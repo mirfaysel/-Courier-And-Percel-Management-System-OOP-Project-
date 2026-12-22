@@ -1,0 +1,2 @@
+A-0004|AGENT|Rahim Uddin|01711000001|rahim@courier.test|agent|agent123|BR-001|true
+C-0005|CUSTOMER|Demo Customer|01911000001|demo@courier.test|demo|demo123|Dhanmondi, Dhaka|true
